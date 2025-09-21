@@ -1,0 +1,5 @@
+# Ignore the scripts folder
+scripts/
+
+# Ignore the lib folder
+Lib/
